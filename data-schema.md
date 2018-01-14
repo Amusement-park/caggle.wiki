@@ -19,6 +19,8 @@ type | name
 
 ## user schema
 
+...
+
 user_id | token_type | token 
 ------- | ---------- | ----- 
 djflkdj |  naver     | 12309123kdjfk
