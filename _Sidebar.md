@@ -5,6 +5,7 @@
 ### 2. Domain Knowledge
 
 * [Kaggle](/Amusement-park/caggle/wiki/kaggle)  
+* [Architecture](/Amusement-park/caggle/wiki/architecture)  
 
 ### 3. Data
 
